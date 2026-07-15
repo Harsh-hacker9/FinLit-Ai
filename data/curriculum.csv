@@ -1,0 +1,8 @@
+topic_id,topic_name,difficulty,prerequisite_ids
+1,Budgeting Basics,1,
+2,Compound Interest,2,1
+3,Saving Strategies,2,1
+4,Introduction to Investing,3,2
+5,Credit and Debt Management,2,1
+6,Retirement Planning,3,4
+7,Insurance Essentials,2,1
